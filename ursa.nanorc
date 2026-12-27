@@ -13,7 +13,7 @@ color magenta "\<([0-9]+|0x[[:xdigit:]]+)\>"
 color magenta "\<(true|false|void)\>"
 
 # Strings.
-color green ""([^"\]|\\.)*""
+color green "(\<b)?"([^"\]|\\.)*""
 ## Inaccurate, but it's not possible to balance the number of hashes.
 color green start="r#+"" end=""#+"
 
