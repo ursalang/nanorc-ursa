@@ -7,8 +7,8 @@ comment "//"
 # Reserved words.
 color yellow "\<(and|asm|await|break|continue|else|enum|fn|for|gen|if|impl|in|is|launch|let|loop|match|not|or|pub|return|struct|trait|typealias|use|var|yield)\>"
 
-# Decimal, hexadecimal and binary numbers.
-color magenta "\<([0-9]+(e[+-]?[0-9]+)?|0x[[:xdigit:]]+|0b[01]+)\>"
+# Decimal numbers, which may be imaginary, and hexadecimal and binary numbers.
+color magenta "\<([0-9]+(e[+-]?[0-9]+)?i?|0x[[:xdigit:]]+|0b[01]+)\>"
 # Special values.
 color magenta "\<(true|false|void)\>"
 
